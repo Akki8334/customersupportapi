@@ -1,7 +1,7 @@
 {
   "name": "supportai",
   "private": true,
-  "packageManager": "pnpm@11.25.0",
+  "packageManager": "pnpm@10.32.0",
   "scripts": {
     "dev": "pnpm --parallel --filter @supportai/api --filter @supportai/web dev",
     "build": "pnpm -r build",
