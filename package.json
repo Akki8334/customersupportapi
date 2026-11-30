@@ -1,0 +1,13 @@
+{
+  "name": "supportai",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @supportai/api --filter @supportai/web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "db:generate": "pnpm --filter @supportai/database db:generate",
+    "db:migrate": "pnpm --filter @supportai/database db:migrate",
+    "db:seed": "pnpm --filter @supportai/database db:seed"
+  }
+}
