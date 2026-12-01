@@ -9,3 +9,5 @@ coverage
 *.log
 apps/api/prisma/*.db
 *.tsbuildinfo
+.prisma-composer/
+.alchemy/

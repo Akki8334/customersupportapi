@@ -9,5 +9,24 @@
     "db:generate": "pnpm --filter @supportai/database db:generate",
     "db:migrate": "pnpm --filter @supportai/database db:migrate",
     "db:seed": "pnpm --filter @supportai/database db:seed"
+  },
+  "dependencies": {
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "effect": "4.1.4",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.35"
+  },
+  "pnpm": {
+    "overrides": {
+      "@effect/platform-bun": "4.1.4",
+      "@effect/platform-node": "4.1.4",
+      "@effect/platform-node-shared": "4.1.4",
+      "effect": "4.1.4"
+    }
   }
 }
